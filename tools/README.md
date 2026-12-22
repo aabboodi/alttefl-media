@@ -1,2 +1,4 @@
 Build: `npm i @fontsource/tajawal @fontsource/vazirmatn @fontsource/noto-color-emoji` in a work dir, copy template_slides.html + shot.py there, edit slides (each <section class="s" id="sN"> = 1080x1920), run `python3 shot.py slides.html OUTDIR` (Chrome at /usr/bin/google-chrome), then build the reel with ffmpeg xfade (≈3 s/slide, H.264 veryfast crf 20, yuv420p, add silent AAC track).
 Style: cream #FBF4E6 background, dashed border #E9D9B8, sage #8FB9A8, terracotta #C9785D, blue #5D8AA8, text #3E4A5C, Tajawal (Arabic/Latin), Vazirmatn (Persian), Noto Color Emoji.
+
+Music: owner (2026-12-22) says calm/peaceful piano is too flat — use upbeat, cheerful, playful instrumental music that fits a kids app (e.g. search "playful kids instrumental", "happy ukulele"; prefer titles marked Instrumental). Do not reuse Peaceful Piano 2477944699150252.
