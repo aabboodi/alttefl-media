@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Taj;src:url(node_modules/@fontsource/tajawal/files/tajawal-arabic-800-normal.woff2);font-weight:800}
+@font-face{font-family:Taj;src:url(node_modules/@fontsource/tajawal/files/tajawal-arabic-500-normal.woff2);font-weight:500}
+@font-face{font-family:Taj;src:url(node_modules/@fontsource/tajawal/files/tajawal-latin-800-normal.woff2);font-weight:800;unicode-range:U+0000-00FF}
+@font-face{font-family:Taj;src:url(node_modules/@fontsource/tajawal/files/tajawal-latin-500-normal.woff2);font-weight:500;unicode-range:U+0000-00FF}
+@font-face{font-family:Vaz;src:url(node_modules/@fontsource/vazirmatn/files/vazirmatn-arabic-700-normal.woff2);font-weight:700}
+@font-face{font-family:Emo;src:url(node_modules/@fontsource/noto-color-emoji/files/noto-color-emoji-emoji-400-normal.woff2)}
+*{margin:0;box-sizing:border-box}
+body{background:#fff}
+.s{width:1080px;height:1920px;position:relative;overflow:hidden;background:#FBF4E6;font-family:Taj,Vaz,Emo;color:#3E4A5C;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.s::before{content:"";position:absolute;inset:40px;border:6px dashed #E9D9B8;border-radius:60px}
+.star{position:absolute;font-family:Emo;font-size:70px;opacity:.55}
+.tag{background:#8FB9A8;color:#fff;font-weight:800;font-size:52px;padding:18px 54px;border-radius:60px;margin-bottom:70px}
+h1{font-size:120px;font-weight:800;line-height:1.25}
+h2{font-size:64px;font-weight:500;margin-top:40px;line-height:1.5}
+.emo{font-family:Emo;font-size:420px;line-height:1;margin:30px 0 60px}
+.card{background:#fff;border-radius:50px;padding:40px 70px;box-shadow:0 10px 0 #E9D9B8;width:760px}
+.ar{font-size:150px;font-weight:800;color:#C9785D}
+.fa{font-family:Vaz;font-size:90px;font-weight:700;color:#5D8AA8;direction:rtl}
+.en{font-size:80px;font-weight:800;color:#8FB9A8;direction:ltr;font-family:Taj,sans-serif}
+.lbl{font-size:36px;color:#9AA3AE;font-weight:500}
+.row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-top:3px dotted #EFE3CC}
+.row:first-child{border:0}
+ul{list-style:none;padding:0;margin-top:50px}
+li{font-size:60px;font-weight:500;margin:26px 0}
+.handle{position:absolute;bottom:110px;font-size:44px;color:#9AA3AE;direction:ltr}
+</style><style>
+.q{max-width:860px;font-size:84px;font-weight:800;line-height:1.5;margin-top:20px}
+.kid{font-size:54px;font-weight:500;color:#5D8AA8;margin-top:50px}
+.sub{font-size:60px;font-weight:500;line-height:1.55;margin-top:40px;max-width:880px}
+.dot{width:300px;height:300px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:Emo;font-size:190px;margin:10px 0 60px;box-shadow:0 14px 0 rgba(0,0,0,.08)}
+.card .row{display:grid;grid-template-columns:200px 1fr;align-items:center;justify-items:center;padding:14px 0}
+</style><style>
+.ayah{font-family:Taj;font-size:80px;font-weight:800;line-height:1.9;max-width:900px;color:#3E4A5C}
+.ayah .n{color:#C9785D;font-size:60px}
+.cite{font-size:44px;color:#9AA3AE;margin-top:40px;font-weight:500}
+.plan{width:860px;margin-top:40px}
+.plan .r{display:flex;align-items:center;gap:36px;background:#fff;border-radius:40px;padding:22px 40px;margin:22px 0;box-shadow:0 8px 0 #E9D9B8;font-size:58px;font-weight:500;text-align:right}
+.plan .r b{font-family:Emo;font-size:80px;font-weight:400}
+</style><style>
+.num{width:900px;background:#fff;border-radius:50px;box-shadow:0 10px 0 #E9D9B8;padding:30px 50px;margin:24px 0}
+.num .top{display:flex;align-items:center;justify-content:space-between}
+.num .dig{font-size:190px;font-weight:800;color:#C9785D;line-height:1;width:230px}
+.num .pics{font-family:Emo;font-size:96px;line-height:1.2;flex:1;direction:ltr}
+.num .words{display:flex;justify-content:space-around;align-items:baseline;border-top:3px dotted #EFE3CC;margin-top:20px;padding-top:18px}
+.num .words .ar{font-size:84px}.num .words .fa{font-size:70px}.num .words .en{font-size:66px}
+.digs{display:flex;gap:40px;justify-content:center;font-size:56px;color:#9AA3AE;font-weight:500;margin-top:10px}
+.digs b{font-family:Vaz;font-weight:700}
+</style></head><body>
+<section class="s" id="s1">
+ <span class="star" style="top:180px;right:140px">⭐</span><span class="star" style="top:300px;left:150px">✨</span><span class="star" style="bottom:330px;right:200px">🌟</span>
+ <div class="tag">نتعلّم الأرقام</div>
+ <h1>نعدّ معاً<br>من ١ إلى ٥ 🔢</h1>
+ <h2>مع يوسف وسلمى 👦👧<br>عربي · فارسی · English</h2>
+ <div class="emo" style="font-size:200px;margin-top:80px">🍎🐥🌷</div>
+ <div class="handle">@alttefl_elmoslem</div>
+</section>
+<section class="s" id="s2"><span class="star" style="top:170px;right:150px">✨</span><span class="star" style="bottom:190px;left:130px">⭐</span>
+ <div class="tag" style="background:#5D8AA8">واحد واثنان</div>
+ <div class="num"><div class="top"><span class="dig" style="color:#C9785D">١</span><span class="pics">☀️</span></div>
+<div class="digs"><span>1</span><b>۱</b></div>
+<div class="words"><span class="ar" style="color:#C9785D">واحد</span><span class="fa">یک</span><span class="en">One</span></div></div>
+ <div class="num"><div class="top"><span class="dig" style="color:#5D8AA8">٢</span><span class="pics">🍎🍎</span></div>
+<div class="digs"><span>2</span><b>۲</b></div>
+<div class="words"><span class="ar" style="color:#5D8AA8">اثنان</span><span class="fa">دو</span><span class="en">Two</span></div></div>
+ <div class="kid">☀️ في السماء شمسٌ واحدة<br>🍎 وسلمى معها تفاحتان</div>
+ <div class="handle">@alttefl_elmoslem</div>
+</section>
+<section class="s" id="s3"><span class="star" style="top:170px;right:150px">✨</span><span class="star" style="bottom:190px;left:130px">⭐</span>
+ <div class="tag" style="background:#8FB9A8">ثلاثة وأربعة</div>
+ <div class="num"><div class="top"><span class="dig" style="color:#8FB9A8">٣</span><span class="pics">🐥🐥🐥</span></div>
+<div class="digs"><span>3</span><b>۳</b></div>
+<div class="words"><span class="ar" style="color:#8FB9A8">ثلاثة</span><span class="fa">سه</span><span class="en">Three</span></div></div>
+ <div class="num"><div class="top"><span class="dig" style="color:#C9785D">٤</span><span class="pics">🌷🌷🌷🌷</span></div>
+<div class="digs"><span>4</span><b>۴</b></div>
+<div class="words"><span class="ar" style="color:#C9785D">أربعة</span><span class="fa">چهار</span><span class="en">Four</span></div></div>
+ <div class="kid">🐥 يوسف رأى ثلاثة صيصان<br>🌷 وسقى أربع زهرات</div>
+ <div class="handle">@alttefl_elmoslem</div>
+</section>
+<section class="s" id="s4"><span class="star" style="top:170px;right:150px">✨</span><span class="star" style="bottom:190px;left:130px">⭐</span>
+ <div class="tag" style="background:#C9785D">خمسة</div>
+ <div class="emo" style="font-size:300px;margin:0 0 30px">🖐️</div>
+ <div class="num"><div class="top"><span class="dig" style="color:#5D8AA8">٥</span><span class="pics">⭐⭐⭐⭐⭐</span></div>
+<div class="digs"><span>5</span><b>۵</b></div>
+<div class="words"><span class="ar" style="color:#5D8AA8">خمسة</span><span class="fa">پنج</span><span class="en">Five</span></div></div>
+ <div class="sub">في يدي خمسة أصابع ✋<br>نعدّها معاً: ١ ، ٢ ، ٣ ، ٤ ، ٥</div>
+ <div class="handle">@alttefl_elmoslem</div>
+</section>
+<section class="s" id="s5"><span class="star" style="top:170px;right:150px">✨</span><span class="star" style="bottom:190px;left:130px">⭐</span>
+ <div class="tag" style="background:#5D8AA8">تحدّي اليوم 🧠</div>
+ <h1 style="font-size:100px">كم سمكة<br>في البحر؟</h1>
+ <div class="emo" style="font-size:150px;line-height:1.4;margin:60px 0;direction:ltr">🐟🐠<br>🐟🐠</div>
+ <div class="q" style="font-size:66px;color:#C9785D">عدّوا مع طفلكم<br>واكتبوا الجواب في التعليقات 👇</div>
+ <div class="handle">@alttefl_elmoslem</div>
+</section>
+<section class="s" id="s6">
+ <span class="star" style="top:200px;left:160px">🌙</span><span class="star" style="bottom:190px;left:180px">⭐</span>
+ <div class="tag" style="background:#C9785D">قريباً</div>
+ <h1 style="font-size:88px">نعدّ ونلعب<br>في لعبتنا التعليمية</h1>
+ <ul>
+  <li>🔢 الأرقام من ٠ إلى ٢٠</li>
+  <li>➕ رياضيات بسيطة وممتعة</li>
+  <li>🗣️ عربي · فارسی · English</li>
+  <li>🚫 بلا إعلانات وبلا إنترنت</li>
+ </ul>
+ <h2 style="font-weight:800;color:#8FB9A8;font-size:56px">إلى أيّ رقم يعدّ طفلك؟<br>اكتب لنا في التعليقات 👇</h2>
+ <div class="handle">@alttefl_elmoslem</div>
+</section>
+</body></html>
